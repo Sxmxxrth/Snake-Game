@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <div class="status">
+          <div>
+            <p class="label">Score</p>
+            <p id="score" class="value">0</p>
+          </div>
+          <div>
+            <p class="label">Best</p>
+            <p id="best-score" class="value">0</p>
+          </div>
+        </div>
+
+        <canvas
+          id="game"
+          class="board"
+          width="360"
+          height="360"
+          aria-label="Snake game board"
+        ></canvas>
+
+        <p id="message" class="message">
+          Press an arrow key or WASD to start. Eat food, avoid walls and yourself.
+        </p>
+
+        <div class="actions">
+          <button id="pause-button" type="button">Pause</button>
+          <button id="restart-button" type="button">Restart</button>
+        </div>
+
+        <div class="controls" aria-label="Touch controls">
+          <button data-direction="up" type="button">Up</button>
+          <div class="controls-row">
+            <button data-direction="left" type="button">Left</button>
+            <button data-direction="down" type="button">Down</button>
+            <button data-direction="right" type="button">Right</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
